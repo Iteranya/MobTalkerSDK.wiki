@@ -243,4 +243,5 @@ I have no interest on making a PG or Safe version of this script. Nah fam, I'm h
 There will be no official version of this mod. Everyone is free to fork and contribute to this mod. Make wild things everyone, stuff that will make Microsoft Regret Ever Making Minecraft Their IP. 
 
 With Chaos and Mayhem
-Signed - Iteranya
+
+Signed - Iteranya, A Humble Toy Maker

@@ -206,7 +206,7 @@ Yeah...
 
 So in the DSL, determining position should be like:
 
-(Screen Ratio, Size, Coordinate Position) -> (3x5,3x2,2x0) 
+(Screen Ratio, Size, Coordinate Position) -> (5x3,3x2,2x1)
 
 OR 
 
@@ -217,7 +217,7 @@ OR
 |___|HHH|HHH|HHH|___|
 |___|HHH|HHH|HHH|___|
 |___|___|___|___|___|
-Pictured (3x5,3x2,2x0)
+Pictured (5x3,3x2,2x1)
 ```
 
 And then I code the calculation in Minecraft!!  Whatever that Blit BS is...

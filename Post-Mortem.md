@@ -193,15 +193,25 @@ Okay... I do have to use math...
 |___|___|___|___|___|
 ```
 Okay so, all images and all screens will be defined by their aspect ratio WxH
+
 And like, there we have a 5x3 screen
+
 And like... 3x2 images means that it looks like a horizontal lego brick
+
 So now I just have to make a logic that fits the thing in this thing
+
 Because there's only so much way you can fit a 3x2 images inside a 5x3 rectangle
+
 Yeah...
+
 So in the DSL, determining position should be like:
+
 (Screen Ratio, Size, Coordinate Position) -> (3x5,3x2,2x0) 
+
 OR 
+
 (Preset) -> (LEFT)
+
 ```
  ___ ___ ___ ___ ___
 |___|HHH|HHH|HHH|___|
@@ -209,6 +219,7 @@ OR
 |___|___|___|___|___|
 Pictured (3x5,3x2,2x0)
 ```
+
 And then I code the calculation in Minecraft!!  Whatever that Blit BS is...
 
 So after way, way too many times rebooting minecraft, I fuckin did it. A Grid Based System exactly like I envisioned. It skipped all the pixel measurements and whatever the fuck, and just... (3x5,3x2,2x1) and done. You want something more detailed?  

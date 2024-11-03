@@ -225,7 +225,9 @@ And then I code the calculation in Minecraft!!  Whatever that Blit BS is...
 So after way, way too many times rebooting minecraft, I fuckin did it. A Grid Based System exactly like I envisioned. It skipped all the pixel measurements and whatever the fuck, and just... (3x5,3x2,2x1) and done. You want something more detailed?  
 
 (16x9,5x8,7x1) This the default Center Sprite positioning + dimension
+
 (16x9,5x8,3x1) Left
+
 (16x9,5x8,11x1) Right
 
 Anyway, ya'll script maker don't have to worry about custom positioning for the standard vertical anime girl cute sprite. 

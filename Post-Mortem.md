@@ -236,7 +236,9 @@ Somewhat...
 ## Vanish
 ### Putting On A Mask
 
-It's really done and honestly, I'm spent. I think I will settle with just this. I will now do what I was supposed to do, creating a Mob Talker Script.
+~~It's really done and honestly, I'm spent. I think I will settle with just this. I will now do what I was supposed to do, creating a Mob Talker Script.~~
+
+My Masochist Ass is working on Animation and Custom GUI System right now...
 
 I have no interest on making a PG or Safe version of this script. Nah fam, I'm here for degenerate purposes. So you know what? I'm putting on an alt, pretend to be one of the fans,  and create some uhh... "Interesting" work out of this. Of course, not with this name nor claiming to be official.
 

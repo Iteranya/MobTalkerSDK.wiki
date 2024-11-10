@@ -233,14 +233,14 @@ So after way, way too many times rebooting minecraft, I fuckin did it. A Grid Ba
 Anyway, ya'll script maker don't have to worry about custom positioning for the standard vertical anime girl cute sprite. 
 Somewhat...
 
-## Vanish
-### Putting On A Mask
+## Script Writing
+### Embracing That Degenerate Life
 
 ~~It's really done and honestly, I'm spent. I think I will settle with just this. I will now do what I was supposed to do, creating a Mob Talker Script.~~
 
 My Masochist Ass is working on Animation and Custom GUI System right now...
 
-I have no interest on making a PG or Safe version of this script. Nah fam, I'm here for degenerate purposes. So you know what? I'm putting on an alt, pretend to be one of the fans,  and create some uhh... "Interesting" work out of this. Of course, not with this name nor claiming to be official.
+I have no interest on making a PG or Safe version of this script. Nah fam, I'm here for degenerate purposes. That's why I am NOT claiming that there will be a 'default' or 'official' script
 
 There will be no official version of this mod. Everyone is free to fork and contribute to this mod. Make wild things everyone, stuff that will make Microsoft Regret Ever Making Minecraft Their IP. 
 
